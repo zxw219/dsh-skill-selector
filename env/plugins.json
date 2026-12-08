@@ -1,0 +1,126 @@
+{
+  "schema": "dsh-env@1",
+  "profile": "desktop",
+  "updatedAt": "2026-12-08T05:53:27.757Z",
+  "updatedBy": "DESKTOP-2BOJ9HB",
+  "pluginCount": 29,
+  "bundleCount": 22,
+  "plugins": {
+    "@ayanehana/dsh-reasoning-effort": {
+      "spec": "^1.0.0",
+      "bundle": false
+    },
+    "@deepseek-ai/dsh-subagent-codex": {
+      "spec": "0.2.2-rc.5",
+      "bundle": true
+    },
+    "@eddyskywalker/dsh-chatgpt-subscription": {
+      "spec": "^1.19.0",
+      "bundle": false
+    },
+    "@linxin666/dsh-client-ui-skill-explorer": {
+      "spec": "0.4.21",
+      "bundle": false
+    },
+    "@michengai/dsh-archive-manager": {
+      "spec": "1.6.0",
+      "bundle": true
+    },
+    "@noob-stupid/dsh-plugin-console": {
+      "spec": "^0.5.123",
+      "bundle": true
+    },
+    "@wenaixi/dsh-ponytail": {
+      "spec": "^5.6.10",
+      "bundle": true
+    },
+    "@zxw219/dsh-conversation-window": {
+      "spec": "local:dsh-conversation-window",
+      "bundle": true
+    },
+    "billion-context": {
+      "spec": "^0.1.219",
+      "bundle": true
+    },
+    "ds-harness-remote": {
+      "spec": "^0.6.9",
+      "bundle": false
+    },
+    "dsh-better-sidebar": {
+      "spec": "^0.33.0",
+      "bundle": true
+    },
+    "dsh-blender-plugin": {
+      "spec": "^3.0.6",
+      "bundle": false
+    },
+    "dsh-chat-shell": {
+      "spec": "local:dsh-chat-shell",
+      "bundle": true
+    },
+    "dsh-codex-subscription": {
+      "spec": "3.2.39",
+      "bundle": true
+    },
+    "dsh-codex-subtask-cli": {
+      "spec": "npm:@openai/codex@0.174.0",
+      "bundle": false
+    },
+    "dsh-context": {
+      "spec": "^0.91.0",
+      "bundle": true
+    },
+    "dsh-document-reader": {
+      "spec": "^2.0.0",
+      "bundle": true
+    },
+    "dsh-mattpocock-skills-deck": {
+      "spec": "1.9.0-beta.33",
+      "bundle": true
+    },
+    "dsh-ops": {
+      "spec": "^0.5.7",
+      "bundle": true
+    },
+    "dsh-prompt": {
+      "spec": "^0.4.41",
+      "bundle": true
+    },
+    "dsh-prompt-rewriter": {
+      "spec": "^1.10.2",
+      "bundle": true
+    },
+    "dsh-reference-anything": {
+      "spec": "^0.5.2",
+      "bundle": true
+    },
+    "dsh-rewind-plugin": {
+      "spec": "^0.26.0",
+      "bundle": true
+    },
+    "dsh-share": {
+      "spec": "^0.5.0",
+      "bundle": true
+    },
+    "dsh-side-chat-plus": {
+      "spec": "^0.5.2",
+      "bundle": true
+    },
+    "dsh-skill-selector-default-manual": {
+      "spec": "local-file:dsh-skill-selector:dsh-skill-selector-default-manual-0.9.0.tgz",
+      "bundle": true
+    },
+    "dshmarket": {
+      "spec": "^1.86.1",
+      "bundle": false
+    },
+    "@deepseek-ai/dsh-base": {
+      "builtin": true,
+      "bundle": true
+    },
+    "@deepseek-ai/dsh-web-app": {
+      "builtin": true,
+      "bundle": true
+    }
+  }
+}

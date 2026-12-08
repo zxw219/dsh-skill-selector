@@ -1,0 +1,4 @@
+interface:
+  display_name: "惯性运镜交互预演"
+  short_description: "用可调参数的交互式 HTML 对齐相机轨迹、惯性节奏与自然跟拍需求"
+  default_prompt: "使用 $inertial-camera-previs，把我的运镜想法做成可拖动时间、观察轨迹并调节参数的交互式 HTML 演示。"

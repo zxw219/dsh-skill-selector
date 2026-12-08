@@ -1,7 +1,7 @@
 {
   "schema": "dsh-environment-snapshot@2",
-  "generatedAt": "2026-12-08T03:23:02.170Z",
-  "machine": "ZXW",
+  "generatedAt": "2026-12-08T05:54:36.757Z",
+  "machine": "DESKTOP-2BOJ9HB",
   "dshProfile": "desktop",
   "restore": {
     "script": "restore.mjs",
@@ -19,60 +19,55 @@
     "enabled": [
       "@deepseek-ai/dsh-base",
       "@deepseek-ai/dsh-web-app",
-      "billion-context",
-      "dsh-blender-plugin",
-      "dsh-prompt",
-      "dsh-reference-anything",
-      "dsh-share",
-      "@noob-stupid/dsh-plugin-console",
-      "@deepseek-ai/dsh-experimental-plugin-market-bundle",
-      "dsh-better-sidebar",
-      "dsh-chat-shell",
-      "dsh-side-chat-plus",
-      "@zxw219/dsh-conversation-window",
       "dsh-skill-selector-default-manual",
-      "dsh-rewind-plugin",
-      "dsh-codex-subscription",
-      "@michengai/dsh-archive-manager",
-      "dsh-context",
-      "ds-harness-remote",
-      "dsh-ops",
-      "dsh-prompt-rewriter",
-      "dsh-image-gen",
+      "@zxw219/dsh-conversation-window",
+      "dsh-chat-shell",
+      "dsh-better-sidebar",
+      "@noob-stupid/dsh-plugin-console",
       "@wenaixi/dsh-ponytail",
-      "dsh-native-agents"
+      "billion-context",
+      "dsh-context",
+      "dsh-document-reader",
+      "dsh-prompt",
+      "dsh-share",
+      "dsh-prompt-rewriter",
+      "dsh-ops",
+      "dsh-mattpocock-skills-deck",
+      "dsh-rewind-plugin",
+      "dsh-reference-anything",
+      "dsh-side-chat-plus",
+      "@michengai/dsh-archive-manager",
+      "dsh-codex-subscription",
+      "@deepseek-ai/dsh-subagent-codex"
     ],
     "dependencies": {
-      "@ayanehana/dsh-reasoning-effort": "1.0.0",
-      "@eddyskywalker/dsh-chatgpt-subscription": "0.72.0",
-      "@linxin666/dsh-client-ui-skill-explorer": "0.4.18",
-      "@michengai/dsh-archive-manager": "1.4.1",
-      "@noob-stupid/dsh-plugin-console": "0.5.110",
-      "@wenaixi/dsh-ponytail": "5.6.6",
-      "@zxw219/dsh-conversation-window": "link:C:/Users/Administrator/Desktop/DeepSeekHarnessWorkspace/dsh-conversation-window",
-      "billion-context": "0.1.216",
-      "ds-harness-remote": "0.6.6",
-      "dsh-agent-dock": "link:C:/Users/Administrator/Desktop/DeepSeekHarnessWorkspace/dsh-agent-dock",
-      "dsh-better-sidebar": "0.32.1",
-      "dsh-blender-plugin": "3.0.6",
-      "dsh-chat-shell": "github:zxw219/dsh-chat-shell#rail",
-      "dsh-codex-subscription": "3.2.27",
-      "dsh-codex-subtask-cli": "npm:@openai/codex@0.166.0",
-      "dsh-context": "0.86.0",
-      "dsh-document-reader": "1.0.3",
-      "dsh-image-gen": "0.11.4",
+      "@ayanehana/dsh-reasoning-effort": "^1.0.0",
+      "@deepseek-ai/dsh-subagent-codex": "0.2.2-rc.5",
+      "@eddyskywalker/dsh-chatgpt-subscription": "^1.19.0",
+      "@linxin666/dsh-client-ui-skill-explorer": "0.4.21",
+      "@michengai/dsh-archive-manager": "1.6.0",
+      "@noob-stupid/dsh-plugin-console": "^0.5.123",
+      "@wenaixi/dsh-ponytail": "^5.6.10",
+      "@zxw219/dsh-conversation-window": "local:dsh-conversation-window",
+      "billion-context": "^0.1.219",
+      "ds-harness-remote": "^0.6.9",
+      "dsh-better-sidebar": "^0.33.0",
+      "dsh-blender-plugin": "^3.0.6",
+      "dsh-chat-shell": "local:dsh-chat-shell",
+      "dsh-codex-subscription": "3.2.39",
+      "dsh-codex-subtask-cli": "npm:@openai/codex@0.174.0",
+      "dsh-context": "^0.91.0",
+      "dsh-document-reader": "^2.0.0",
       "dsh-mattpocock-skills-deck": "1.9.0-beta.33",
-      "dsh-native-agents": "1.0.0",
-      "dsh-ops": "0.5.5",
-      "dsh-plugin-tool-management": "0.22.8",
-      "dsh-prompt": "0.4.41",
-      "dsh-prompt-rewriter": "1.8.4",
-      "dsh-reference-anything": "0.5.2",
-      "dsh-rewind-plugin": "0.22.2",
-      "dsh-share": "0.5.0",
-      "dsh-side-chat-plus": "0.5.2",
-      "dsh-skill-selector-default-manual": "link:../../../Desktop/DeepSeekHarnessWorkspace/dsh-skill-selector",
-      "dshmarket": "1.73.25"
+      "dsh-ops": "^0.5.7",
+      "dsh-prompt": "^0.4.41",
+      "dsh-prompt-rewriter": "^1.10.2",
+      "dsh-reference-anything": "^0.5.2",
+      "dsh-rewind-plugin": "^0.26.0",
+      "dsh-share": "^0.5.0",
+      "dsh-side-chat-plus": "^0.5.2",
+      "dsh-skill-selector-default-manual": "local-file:dsh-skill-selector:dsh-skill-selector-default-manual-0.9.0.tgz",
+      "dshmarket": "^1.86.1"
     }
   },
   "skillGroups": [
@@ -85,9 +80,9 @@
       "memberCount": 90
     }
   ],
-  "skillCount": 306,
+  "skillCount": 312,
   "githubSkills": 90,
-  "bundledSkills": 216,
+  "bundledSkills": 222,
   "skills": [
     {
       "dir": "acting-performance",
@@ -1226,6 +1221,16 @@
       }
     },
     {
+      "dir": "direct-seedance-2-5-prompts-v2",
+      "name": "direct-seedance-2-5-prompts-v2",
+      "description": "将已确定的剧本片段、镜头方案、多模态参考、前段视频状态或成片问题，转译为可直接使用的 Seedance 2.5 正式提示词。用于用户明确要求 Seedance 2.5 Prompt、投喂稿、连续生成、参考视频转制、局部或整段编辑、成片返修；不用于尚未定稿的故事开发、单纯分镜讨论，也不直接生成视频。",
+      "group": null,
+      "source": {
+        "type": "bundle",
+        "path": "snapshots/skills/direct-seedance-2-5-prompts-v2"
+      }
+    },
+    {
       "dir": "direct-seedance-2-5-prompts-z",
       "name": "direct-seedance-2-5-prompts-z",
       "description": "将已确定的剧本片段、镜头方案、多模态参考、前段视频状态或成片问题，转译为可直接使用的 Seedance 2.5 六栏正式提示词（投喂稿改良版 z）。用于用户明确要求 Seedance 2.5 Prompt、投喂稿、连续生成、参考视频转制、局部或整段编辑、成片返修；不用于尚未定稿的故事开发、单纯分镜讨论，也不直接生成视频。",
@@ -1736,6 +1741,26 @@
       }
     },
     {
+      "dir": "image-prompt-reverse",
+      "name": "image-prompt-reverse",
+      "description": "反推一张图生成专业级 AI 图像提示词（Midjourney/DALL-E/Stable Diffusion/Flux），独家叠加惊艳增强层把还原同款升级为电影感/胶片感/商业大片。覆盖通用/字体Logo/风景/摄影人像/插画/产品/美食/建筑室内/时尚/汽车等场景，输出还原版+惊艳版+3变体+平台适配版。Use when reversing an image into a prompt or crafting stunning image-generation prompts for MJ/DALL-E/SD/Flux.",
+      "group": null,
+      "source": {
+        "type": "bundle",
+        "path": "snapshots/skills/image-prompt-reverse"
+      }
+    },
+    {
+      "dir": "image-replication-json",
+      "name": "image-replication-json",
+      "description": "Generate a structured JSON prompt from one or more reference images to faithfully recreate a final still frame: composition, framing, camera angle, lighting, color palette, tone, shadow structure, material texture, atmosphere, and realism. Use when the user asks for JSON, prompt writing, visual repl",
+      "group": null,
+      "source": {
+        "type": "bundle",
+        "path": "snapshots/skills/image-replication-json"
+      }
+    },
+    {
       "dir": "image-swiss-poster",
       "name": "image-swiss-poster",
       "description": "把任意角色编译成现代瑞士主义（国际主义平面设计 / Modern Swiss Style）风格的竖版角色海报提示词——超大无衬线标题、非对称网格、大面积留白、强调色至多一种、坐标与编号次级信息层，可选中文书法＋印章的东方变体。覆盖 GPT Image 2 与 GPT Image 2.5。输出完整、可直接复制的提示词。",
@@ -1753,6 +1778,16 @@
       "source": {
         "type": "bundle",
         "path": "snapshots/skills/industry-briefing"
+      }
+    },
+    {
+      "dir": "inertial-camera-previs",
+      "name": "inertial-camera-previs",
+      "description": "将文字运镜意图、物理或天体比喻转成可拖动时间、观察轨迹和调节参数的交互式 HTML 运镜演示，设计有惯性、重量感及自然跟随的相机运动。用于“像之前运镜一样演示”、交互运镜原型、相机轨迹可视化、实拍惯性或跟拍修正；也支持解释相关术语。不用于默认修改 Blender 工程、直接生成视频或编写 Seedance 正式提示词。",
+      "group": null,
+      "source": {
+        "type": "bundle",
+        "path": "snapshots/skills/inertial-camera-previs"
       }
     },
     {
@@ -1873,6 +1908,16 @@
       "source": {
         "type": "bundle",
         "path": "snapshots/skills/mechanical-transformation-design"
+      }
+    },
+    {
+      "dir": "midjourney-prompt-skill",
+      "name": "midjourney-prompt-skill",
+      "description": "Create and refine Midjourney prompts from user feedback, scripts, novels, reference images, or existing prompt MD files. Use when the user wants cinematic prompt iteration, asks to translate visual critique into prompt language, wants source-material-aware prompts, or wants prompt changes maintained",
+      "group": null,
+      "source": {
+        "type": "bundle",
+        "path": "snapshots/skills/midjourney-prompt-skill"
       }
     },
     {
@@ -2135,6 +2180,16 @@
       "source": {
         "type": "bundle",
         "path": "snapshots/skills/prompt-library"
+      }
+    },
+    {
+      "dir": "prompt-reverse-engineer",
+      "name": "prompt-reverse-engineer",
+      "description": "多模态 Prompt 逆向工程技能。当用户提供一段文本、一张图片或一个视频，并要求逆向/复刻/拆解其创作逻辑、还原为可复用 Prompt 时激活。触发词（中英双语）：逆向 prompt、反向生成、复刻这个文案/风格/图片/视频、把这段文字/这张图/这个视频变成 prompt、拆解文案/镜头/分镜、prompt 优化；prompt reverse engineering、reverse engineer this text/image/video、recreate this style as a prompt。输出适配 Midjourney V8.2 / Stable Diffusion 3.5",
+      "group": null,
+      "source": {
+        "type": "bundle",
+        "path": "snapshots/skills/prompt-reverse-engineer"
       }
     },
     {

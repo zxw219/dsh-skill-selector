@@ -1,0 +1,4 @@
+interface:
+  display_name: "Midjourney 提示词 Skill"
+  short_description: "根据剧本参考图和画面反馈迭代 Midjourney 提示词"
+  default_prompt: "Use $midjourney-prompt-skill to refine a Midjourney prompt from script notes, source text, or visual feedback."

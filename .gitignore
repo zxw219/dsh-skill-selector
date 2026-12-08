@@ -11,3 +11,10 @@ __pycache__/
 *.pyc
 .last-updated
 coverage/
+
+# YouMind 上游提示词库：每次使用插件会自动 --force 刷新，不随版本库同步。
+# 文件仍保留在本地磁盘，打包安装不受影响；新机器首次使用点一次「更新完整库」重建。
+full/youmind/**/references/*.json
+
+# 环境同步脚本的临时输出
+env/.cache/

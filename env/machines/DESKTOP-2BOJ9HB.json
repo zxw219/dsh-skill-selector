@@ -1,0 +1,13 @@
+{
+  "host": "DESKTOP-2BOJ9HB",
+  "role": "work",
+  "user": "admin",
+  "home": "C:/Users/admin",
+  "localPaths": {
+    "dsh-conversation-window": "C:/Users/admin/Desktop/dsh-conversation-window",
+    "dsh-chat-shell": "C:/Users/admin/Desktop/dsh-chat-shell",
+    "dsh-skill-selector": "C:/Users/admin/Desktop/dsh-skill-selector"
+  },
+  "dshCli": "C:/Users/admin/AppData/Local/Programs/DeepSeek Harness/resources/runtime/cli/bin/dsh.cmd",
+  "skillsRoot": "C:/Users/admin/.dsh/skills"
+}

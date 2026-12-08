@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image Replication JSON"
+  short_description: "JSON prompt from a reference image"
+  default_prompt: "Upload one reference image and generate a JSON prompt that recreates its composition, lighting, colors, tone, material texture, and photographic feel."

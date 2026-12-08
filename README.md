@@ -19,6 +19,30 @@
 
 在当前对话说“打开技能选择器”“我要使用 MJ 提示词”或“打开提示词工作台”，AI 调用 `prompt_workbench action=open`，在该对话右侧展开技能选择页。也可点击对话标题栏入口。不再手动选择对话。只有点击需要网页的技能后才打开 Chrome 新窗口；Chrome 未运行时直接启动。通过已安装的 Chrome 执行 `--new-window`，不改变系统默认浏览器。
 
+## 环境同步（两台电脑）
+
+本仓库同时承担工作电脑与家里电脑的 DSH 环境同步。清单与机器无关，路径在各自机器上翻译。
+
+- `env/plugins.json`：唯一真源，记录插件名、版本、是否注册 bundle。不含绝对路径。
+- `env/machines/<主机名>.json`：每台机器一份，把逻辑名映射成该机的实际目录，并记录 `dshCli`。
+- `env/capture.mjs`：采集本机 `~/.dsh/profiles/desktop/package.json` 与 `~/.dsh/skills`，重写清单和 `snapshots/environment.json`。
+- `env/apply.mjs`：按清单在本机安装/卸载插件、补齐 bundle 注册，再调用 `restore.mjs` 还原技能。默认 dry-run。
+
+日常流程（单向，不做双向合并，冲突以最后一次 capture 的机器为准）：
+
+```
+# 改完插件的那台
+node env/capture.mjs && git add -A && git commit -m "env: <主机名>" && git push
+
+# 另一台
+git pull && node env/apply.mjs          # 先看差异
+node env/apply.mjs --yes                # 确认后执行（需先从托盘退出 DSH）
+```
+
+新机器第一次使用：先 `node env/capture.mjs` 生成空白机器档案，填好 `localPaths` 与 `dshCli`，再执行 apply。
+
+`full/youmind/**/references/*.json` 是上游提示词库，插件使用时会自动刷新，已不再入库；新机器首次使用点一次「更新完整库」重建即可。
+
 ## 界面与操作
 
 技能卡片默认展示名称、简短用途与评分，详细说明按需展开。选中卡片有勾选和边框反馈；底部操作栏保持可见，便于浏览长目录后直接使用。单独使用与组合使用采用按钮切换，组合分工只在对应模式展示。使用记录支持点选1～5颗星、可选备注和明确保存反馈。界面沿用DSH明暗主题：普通边框带淡蓝灰，选中项为蓝色，组合主技能为紫色，收藏与评分星为金色，成功/错误分别为绿/红，底栏以淡蓝分隔。颜色由主题令牌混合生成；短暂颜色过渡遵循系统减少动态效果设置，不会因界面动画调用模型。
