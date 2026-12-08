@@ -25,6 +25,8 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.dirname(HERE);
 const argv = process.argv.slice(2);
 const dryRun = argv.includes('--dry-run');
+// 只生成/更新本机机器档案，不覆盖清单（新机器第一次使用时用这个）
+const machineOnly = argv.includes('--machine-only');
 const log = (...a) => process.stdout.write(a.join(' ') + '\n');
 const warn = (...a) => process.stdout.write('  ! ' + a.join(' ') + '\n');
 
@@ -182,6 +184,21 @@ for (const [name, spec] of Object.entries(deps)) {
 }
 for (const b of bundles) {
   if (!plugins[b]) plugins[b] = { builtin: true, bundle: true };
+}
+
+if (machineOnly) {
+  await fsp.mkdir(MACHINE_DIR, { recursive: true });
+  if (!machine.dshCli) {
+    const guess = path.join(process.env.LOCALAPPDATA || '', 'Programs', 'DeepSeek Harness', 'resources', 'runtime', 'cli', 'bin', 'dsh.cmd');
+    if (fs.existsSync(guess)) machine.dshCli = norm(guess);
+  }
+  machine.skillsRoot = machine.skillsRoot || norm(SKILLS_ROOT);
+  await fsp.writeFile(machineFile, JSON.stringify(machine, null, 2) + '\n');
+  log(`主机 ${host}：已生成机器档案 ${path.relative(ROOT, machineFile).replace(/\\/g, '/')}`);
+  for (const [k, v] of Object.entries(machine.localPaths)) log(`  ${k} -> ${v}`);
+  if (!machine.dshCli) log('  ! 没找到 dshCli，请手动填写机器档案里的 dshCli');
+  log('下一步：node env/apply.mjs');
+  process.exit(0);
 }
 
 const manifest = {

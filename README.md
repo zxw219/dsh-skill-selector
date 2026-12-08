@@ -39,7 +39,7 @@ git pull && node env/apply.mjs          # 先看差异
 node env/apply.mjs --yes                # 确认后执行（需先从托盘退出 DSH）
 ```
 
-新机器第一次使用：先 `node env/capture.mjs` 生成空白机器档案，填好 `localPaths` 与 `dshCli`，再执行 apply。
+新机器第一次使用：`git pull` 后运行 `node env/capture.mjs --machine-only`，它会按本机 profile 里现有的 `link:`/`file:` 路径自动生成机器档案（逻辑名取目录名），再执行 apply。
 
 `full/youmind/**/references/*.json` 是上游提示词库，插件使用时会自动刷新，已不再入库；新机器首次使用点一次「更新完整库」重建即可。
 
