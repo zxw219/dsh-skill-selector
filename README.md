@@ -19,27 +19,11 @@
 
 在当前对话说“打开技能选择器”“我要使用 MJ 提示词”或“打开提示词工作台”，AI 调用 `prompt_workbench action=open`，在该对话右侧展开技能选择页。也可点击对话标题栏入口。不再手动选择对话。只有点击需要网页的技能后才打开 Chrome 新窗口；Chrome 未运行时直接启动。通过已安装的 Chrome 执行 `--new-window`，不改变系统默认浏览器。
 
-## 环境同步（两台电脑）
+## 技能与本机配置
 
-本仓库同时承担工作电脑与家里电脑的 DSH 环境同步。清单与机器无关，路径在各自机器上翻译。
+选择器从 DSH 当前生效的目录读取技能。换机时请在个人环境管理流程中恢复技能和插件，再启动选择器。本仓库仅维护选择器源码、界面文案和运行资源。
 
-- `env/plugins.json`：唯一真源，记录插件名、版本、是否注册 bundle。不含绝对路径。
-- `env/machines/<主机名>.json`：每台机器一份，把逻辑名映射成该机的实际目录，并记录 `dshCli`。
-- `env/capture.mjs`：采集本机 `~/.dsh/profiles/desktop/package.json` 与 `~/.dsh/skills`，重写清单和 `snapshots/environment.json`。
-- `env/apply.mjs`：按清单在本机安装/卸载插件、补齐 bundle 注册，再调用 `restore.mjs` 还原技能。默认 dry-run。
-
-日常流程（单向，不做双向合并，冲突以最后一次 capture 的机器为准）：
-
-```
-# 改完插件的那台
-node env/capture.mjs && git add -A && git commit -m "env: <主机名>" && git push
-
-# 另一台
-git pull && node env/apply.mjs          # 先看差异
-node env/apply.mjs --yes                # 确认后执行（需先从托盘退出 DSH）
-```
-
-新机器第一次使用：`git pull` 后运行 `node env/capture.mjs --machine-only`，它会按本机 profile 里现有的 `link:`/`file:` 路径自动生成机器档案（逻辑名取目录名），再执行 apply。
+旧版双机同步功能已停用。请停用任何仍指向旧同步命令的本机计划任务，避免把过期插件配置重新应用到当前设备。个人技能副本、机器路径和自动化运行记录不应随本项目提交。
 
 `full/youmind/**/references/*.json` 是上游提示词库，插件使用时会自动刷新，已不再入库；新机器首次使用点一次「更新完整库」重建即可。
 

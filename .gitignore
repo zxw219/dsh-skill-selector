@@ -16,5 +16,8 @@ coverage/
 # 文件仍保留在本地磁盘，打包安装不受影响；新机器首次使用点一次「更新完整库」重建。
 full/youmind/**/references/*.json
 
-# 环境同步脚本的临时输出
-env/.cache/
+# Keep personal snapshots, machine profiles and automation notes local.
+/env/
+/snapshots/
+/restore.mjs
+/.workbuddy/
